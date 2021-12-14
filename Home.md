@@ -13,7 +13,7 @@
    - [最新的库](https://github.com/adafruit/DHT-sensor-library)
    - [Dragino](https://wiki.dragino.com/index.php?title=MyDevices)
 
-6. s
+6. Cayenne LPP
    - [官方](https://developers.mydevices.com/cayenne/docs/lora/#lora-cayenne-low-power-payload)
    - [TTN](https://www.thethingsnetwork.org/forum/t/no-fields-is-shown-while-cayennelpp-payload-formats-configured/32798/2?u=learner)
    - [Chirpstack](https://forum.chirpstack.io/t/cayenne-lpp-decoding-error/1300/2?u=shirou_emiya)
