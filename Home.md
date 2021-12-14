@@ -12,4 +12,10 @@
 5. [DHT22温湿度传感器说明](https://wiki.dfrobot.com.cn/_SKU_SEN0137_%E9%AB%98%E7%B2%BE%E5%BA%A6DHT22%E6%B8%A9%E6%B9%BF%E5%BA%A6%E4%BC%A0%E6%84%9F%E5%99%A8)
    - [最新的库](https://github.com/adafruit/DHT-sensor-library)
    - [Dragino](https://wiki.dragino.com/index.php?title=MyDevices)
+
+6. s
+   - [官方](https://developers.mydevices.com/cayenne/docs/lora/#lora-cayenne-low-power-payload)
+   - [TTN](https://www.thethingsnetwork.org/forum/t/no-fields-is-shown-while-cayennelpp-payload-formats-configured/32798/2?u=learner)
+   - [Chirpstack](https://forum.chirpstack.io/t/cayenne-lpp-decoding-error/1300/2?u=shirou_emiya)
+   - [Rak](https://docs.rakwireless.com.cn/Product-Categories/WisNode/RAK7204/Quickstart/#%E6%95%B0%E6%8D%AE%E6%A0%BC%E5%BC%8F%E8%AF%B4%E6%98%8E)
    
