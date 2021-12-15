@@ -9,7 +9,9 @@
    - 要网关距离节点近
    - ``LMIC_DEBUG_LEVEL = 1``会增加成功率 (需要将``ControlOption = 0``，否则内存压力过大无法正常输出)
 
-5. [DHT22温湿度传感器说明](https://wiki.dfrobot.com.cn/_SKU_SEN0137_%E9%AB%98%E7%B2%BE%E5%BA%A6DHT22%E6%B8%A9%E6%B9%BF%E5%BA%A6%E4%BC%A0%E6%84%9F%E5%99%A8)
-   - [最新的库](https://github.com/adafruit/DHT-sensor-library)
+5. [DHT22温湿度传感器](https://wiki.dfrobot.com.cn/_SKU_SEN0137_%E9%AB%98%E7%B2%BE%E5%BA%A6DHT22%E6%B8%A9%E6%B9%BF%E5%BA%A6%E4%BC%A0%E6%84%9F%E5%99%A8)
+   - [adafruit](https://github.com/adafruit/DHT-sensor-library)
    - [Dragino](https://wiki.dragino.com/index.php?title=MyDevices)
-   
+
+6. [CCS811空气质量传感器](https://wiki.dfrobot.com.cn/_SKU_SEN0339_CCS811%E7%A9%BA%E6%B0%94%E8%B4%A8%E9%87%8F%E4%BC%A0%E6%84%9F%E5%99%A8)
+   - [adafruit](https://github.com/adafruit/Adafruit_CCS811)
