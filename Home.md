@@ -21,3 +21,6 @@
 
 2. [CCS811空气质量传感器](https://wiki.dfrobot.com.cn/_SKU_SEN0339_CCS811%E7%A9%BA%E6%B0%94%E8%B4%A8%E9%87%8F%E4%BC%A0%E6%84%9F%E5%99%A8)
    - [adafruit](https://github.com/adafruit/Adafruit_CCS811)
+
+### 4 IDE
+[Visual Micro破解](https://blog.csdn.net/qq_43406116/article/details/120744326)
