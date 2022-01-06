@@ -6,7 +6,9 @@
 1. [Chirpstack](https://www.chirpstack.io/application-server/use/devices/#generic-arduino-lmic-based-devices
 )
 
-2. [Dragino CN470 support prototype](https://www.dragino.com/downloads/downloads/LoRa_IoT_Kit/v2-Kit/Single%20Channel%20LoRa%20IoT%20Kit%20v2%20User%20Manual_v1.0.7.pdf)
+2. LMIC官方未提供CN470地区支持：
+   - 需要自己手动根据LoRaWAN Regional Parameter文件添加支持
+   - [Dragino CN470 support prototype](https://www.dragino.com/downloads/downloads/LoRa_IoT_Kit/v2-Kit/Single%20Channel%20LoRa%20IoT%20Kit%20v2%20User%20Manual_v1.0.7.pdf)
 
 3. 下发MACCommand / OTAA入网注意事项: 
    - 要网关距离节点近
