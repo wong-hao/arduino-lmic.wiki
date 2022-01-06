@@ -23,4 +23,5 @@
    - [adafruit](https://github.com/adafruit/Adafruit_CCS811)
 
 ### 4 IDE
-[Visual Micro破解](https://blog.csdn.net/qq_43406116/article/details/120744326)
+1. Arduino注意串口波特率与程序设置相同
+2. [Visual Micro破解](https://blog.csdn.net/qq_43406116/article/details/120744326)
