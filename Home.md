@@ -16,14 +16,20 @@
 
 4. [限制Payload长度以更好Debug](https://github.com/mcci-catena/arduino-lmic#enabling-long-messages)
 5. [调整RX窗口以更好处理下行链路及OTAA入网](https://github.com/mcci-catena/arduino-lmic#lmic_setclockerror) 
-### 3 Sensors
+
+### 3 LoRa chip
+1. [Dragino](https://www.dragino.com/products/lora/item/102-lora-shield.html)
+- [sx1278](https://wiki.dragino.com/index.php?title=LoRa_Questions)
+s
+### 4 Sensors
 1. [DHT22温湿度传感器](https://wiki.dfrobot.com.cn/_SKU_SEN0137_%E9%AB%98%E7%B2%BE%E5%BA%A6DHT22%E6%B8%A9%E6%B9%BF%E5%BA%A6%E4%BC%A0%E6%84%9F%E5%99%A8)
    - [adafruit](https://github.com/adafruit/DHT-sensor-library)
    - [Dragino](https://wiki.dragino.com/index.php?title=MyDevices)
+   - 接线更改注意: VCC-3.3V / S-A1
 
 2. [CCS811空气质量传感器](https://wiki.dfrobot.com.cn/_SKU_SEN0339_CCS811%E7%A9%BA%E6%B0%94%E8%B4%A8%E9%87%8F%E4%BC%A0%E6%84%9F%E5%99%A8)
    - [adafruit](https://github.com/adafruit/Adafruit_CCS811)
 
-### 4 IDE
+### 5 IDE
 1. Arduino注意串口波特率与程序设置相同
 2. [Visual Micro破解](https://blog.csdn.net/qq_43406116/article/details/120744326)
