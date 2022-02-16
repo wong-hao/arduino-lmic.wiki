@@ -33,3 +33,4 @@ s
 ### 5 IDE
 1. Arduino注意串口波特率与程序设置相同
 2. [Visual Micro破解](https://blog.csdn.net/qq_43406116/article/details/120744326)
+3. [Visual.Micro.Processing.Sketch.dll](https://link.jscdn.cn/sharepoint/aHR0cHM6Ly9zZXVlZHVjbjEtbXkuc2hhcmVwb2ludC5jb20vOnU6L2cvcGVyc29uYWwvMjIwMjA0NjAxX3NldV9lZHVfY24vRVZQWUpBV1hLclJOb2hVT2RZaUpqOUlCYlVaZFdCemNDekxfVmFuZG1nRFJkUT9lPTVmZm9NaA.jpg)
