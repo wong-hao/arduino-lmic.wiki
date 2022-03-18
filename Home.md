@@ -1,21 +1,21 @@
 ### 1 Overall
-1. [LoRaWAN libraries](https://www.thethingsnetwork.org/forum/t/overview-of-lorawan-libraries-howto/24692/29)
-   - [Semtech LMIC](https://lora-developers.semtech.cn/learn/hands-on-labs/how-to-build-deploy-a-lorawan-network/how-to-build-deploy-a-lorawan-network-introduction/)
-   - [LoRaMAC](https://lora-developers.semtech.cn/learn/hands-on-labs/loramac-node-lab/loramac-node-lab-overview/)
+1. [Semtech LMIC](https://lora-developers.semtech.cn/learn/hands-on-labs/how-to-build-deploy-a-lorawan-network/how-to-build-deploy-a-lorawan-network-introduction/)
 ### 2 Library
 1. [Chirpstack](https://www.chirpstack.io/application-server/use/devices/#generic-arduino-lmic-based-devices
 )
 
-2. LMIC官方未提供CN470地区支持：
+2. [765754](https://www.765754.com/learn/tutorials/esp32-lora-1-ch-gateway-lorawan-and-the-things-network)
+
+3. LMIC官方未提供CN470地区支持：
    - 需要自己手动根据LoRaWAN Regional Parameter文件添加支持
    - [Dragino CN470 support prototype](https://www.dragino.com/downloads/downloads/LoRa_IoT_Kit/v2-Kit/Single%20Channel%20LoRa%20IoT%20Kit%20v2%20User%20Manual_v1.0.7.pdf)
 
-3. 下发MACCommand / OTAA入网注意事项: 
+4. 下发MACCommand / OTAA入网注意事项: 
    - 要网关距离节点近
    - ``LMIC_DEBUG_LEVEL = 1``会增加成功率 (需要将``ControlOption = 0``，否则内存压力过大无法正常输出)
 
-4. [限制Payload长度以更好Debug](https://github.com/mcci-catena/arduino-lmic#enabling-long-messages)
-5. [调整RX窗口以更好处理下行链路及OTAA入网](https://github.com/mcci-catena/arduino-lmic#lmic_setclockerror) 
+5. [限制Payload长度以更好Debug](https://github.com/mcci-catena/arduino-lmic#enabling-long-messages)
+6. [调整RX窗口以更好处理下行链路及OTAA入网](https://github.com/mcci-catena/arduino-lmic#lmic_setclockerror) 
 
 ### 3 LoRa chip
 1. [Dragino](https://www.dragino.com/products/lora/item/102-lora-shield.html)
