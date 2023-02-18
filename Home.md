@@ -34,3 +34,9 @@ s
 1. Arduino注意串口波特率与程序设置相同
 2. [Visual Micro破解](https://blog.csdn.net/qq_43406116/article/details/120744326)
 3. [Visual.Micro.Processing.Sketch.dll](https://link.jscdn.cn/sharepoint/aHR0cHM6Ly9zZXVlZHVjbjEtbXkuc2hhcmVwb2ludC5jb20vOnU6L2cvcGVyc29uYWwvMjIwMjA0NjAxX3NldV9lZHVfY24vRVZQWUpBV1hLclJOb2hVT2RZaUpqOUlCYlVaZFdCemNDekxfVmFuZG1nRFJkUT9lPTVmZm9NaA.jpg)
+
+### 6 [cayenne lpp](https://docs.mydevices.com/docs/lorawan/cayenne-lpp)
+1. 数值范围=精度*(十六进制转十进制)：
+   - Humidity Sensor = 0.5 * FF (1 Byte)
+   - Temperature Sensor	= 0.1 * FFFF (2 Byte)
+   - Illuminance Sensor	= 1 * FFFF (2 Byte)
